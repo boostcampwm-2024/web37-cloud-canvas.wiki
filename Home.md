@@ -55,7 +55,10 @@ graph TB
 - `hotfix`: 출시 제품 버그 수정
 
 ### ✅ 커밋 컨벤션
-![커밋 컨벤션](https://github.com/user-attachments/assets/b6d1dde7-5cd7-4127-90ec-973226c713cc)
+
+<img width="621" alt="image" src="https://github.com/user-attachments/assets/d387cc71-87cb-4c64-bdc5-916bc3e5e74b">
+
+
 
 - 커밋 명령어: `npm run commit`
 - 스코프 설정
