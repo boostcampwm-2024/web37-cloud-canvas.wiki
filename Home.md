@@ -1,61 +1,71 @@
-# 📝 프로젝트
-누구나 직관적으로 인프라를 구축, 실시간으로 상태를 확인, 통합 관리할 수 있는 **GUI 기반 인프라 관리 프로그램**
+# 🌐 GUI 기반 인프라 관리 프로그램
 
-# 💡 개요
-현재 인프라를 구축하고 관리하는 과정은 복잡하고 사용자에게 친숙하지 않아 효율적 관리에 어려움이 따르는 경우가 많다고 생각했습니다. 다양한 클라우드 서비스 제공자(**ncloud, aws, gcp** 등)가 있지만, 각 플랫폼의 인터페이스가 각 회사마다 다르며 사용자 친화적이지 않아 여러 서비스에 분산된 인프라 자원을 효과적으로 통합 / 관리하는 데 어려움이 있다고 판단하였습니다.
+## 📝 프로젝트 소개
+누구나 직관적으로 인프라를 구축하고, 실시간으로 상태를 확인하며, 통합 관리할 수 있는 **GUI 기반 인프라 관리 프로그램**입니다.
 
-이 문제를 해결하기 위해,  각 클라우드 서비스의 인프라를 하나의 인터페이스에서 효율적으로 접근하고, 다양한 클라우드 서비스 제공사의 인프라를 하나의 GUI 형태로 통합하여 관리할 수 있는 도구가 있으면 좋겠다고 생각했습니다. 
+## 💡 개요
+현재 인프라 구축 및 관리 과정의 문제점:
+- 복잡하고 사용자 친화적이지 않은 인터페이스
+- 다양한 클라우드 서비스 제공자(**ncloud, aws, gcp** 등)별로 상이한 플랫폼 인터페이스
+- 분산된 인프라 자원의 통합 관리의 어려움
 
-따라서, 누구나 직관적으로 인프라를 구축, 실시간으로 상태를 확인, 통합 관리할 수 있는 **GUI 기반 인프라 관리 프로그램**을 개발하고자 합니다.
+**해결방안**: 각 클라우드 서비스의 인프라를 하나의 GUI 인터페이스로 통합하여 효율적으로 관리할 수 있는 도구를 개발
 
-# 📌그라운드 룰
+## 📌 그라운드 룰
 
-### 💻 개발
+### 💻 개발 프로세스
+- **스프린트 일정**
+  - 스프린트 기간: 매주 토요일 ~ 수요일
+  - 스프린트 리뷰: 매주 목요일
+  - 스프린트 계획: 매주 금요일(개요) → 토요일(세부사항)
 
-- 스프린트: 매주 토요일 ~ 수요일
-- 스프린트 리뷰: 매주 목요일
-- 스프린트 계획 수립: 매주 금요일은 개요만 잡고 세부사항은 토요일에 수립
-- `Epics`: 스프린트 기간에 각자 구현할 기능
-- `Tasks`: Epics내에서 세부적으로 구현해야할 기능
-    - **due**, **priority**, **epic** 설정 꼭 하기
-- `Bug`: Epics, Tasks를 구현하며 발생한 문제 사항들
+- **작업 관리**
+  - `Epics`: 스프린트 기간 내 구현할 주요 기능
+  - `Tasks`: Epic 내 세부 구현 기능
+    - 필수 설정: **due**, **priority**, **epic**
+  - `Bug`: 구현 과정에서 발생한 문제 사항
 
-### 👥 커뮤니티
-
-- 결정 사항이 있을 시 다수결이 원칙
-    - 단, 동표일 경우 Moderator가 결정
-- 온라인일 때 4명이서 모여야 할 경우 줌에서 회의. 그외의 경우는 게더타운에서 있기(코어타임이 끝날 때까지)
-- 개인적인 참고 문서 작성은 “메모”에 하기, 정리가 다 된 문서는 참고 자료(프로젝트 위키)로 이동
+### 👥 커뮤니케이션
+- **의사결정**: 다수결 원칙 (동표 시 Moderator 결정)
+- **회의 방식**
+  - 4인 회의: Zoom
+  - 그 외: 게더타운 (코어타임 종료까지)
+- **문서 관리**
+  - 개인 참고 문서: "메모" 섹션
+  - 정리 완료 문서: 프로젝트 위키
 
 ### 📃 데일리 스크럼
-
-- 매일 오전 10시에 시작
-- 시간은 30분 내외
-- 어제 한 일 또는 이슈, 오늘 할 일에 대해 간단히 공유
-- 코어 타임 참여에 문제가 있을 경우 공유
+- **시간**: 매일 오전 10시
+- **소요 시간**: 30분 내외
+- **공유 내용**
+  - 전일 작업 내용 및 이슈
+  - 금일 작업 계획
+  - 코어 타임 참여 이슈
 
 ### 🪵 브랜치 전략
-
-1. `main` : 제품 출시 버전을 관리하는 메인 브랜치
-2. `development`: 다음 출시 버전을 위해 개발하는 브랜치
-3. `feature`: 새로운 기능을 개발하는 브랜치
-4. `hotfix` : 출시된 제품의 버그를 고치기 위한 브랜치
+```mermaid
+graph TB
+    A[main] --> B[development]
+    B --> C[feature]
+    A --> D[hotfix]
+```
+- `main`: 제품 출시 버전 관리
+- `development`: 다음 출시 버전 개발
+- `feature`: 신규 기능 개발
+- `hotfix`: 출시 제품 버그 수정
 
 ### ✅ 커밋 컨벤션
+![커밋 컨벤션](https://github.com/user-attachments/assets/b6d1dde7-5cd7-4127-90ec-973226c713cc)
 
-<img width="674" alt="커밋 컨벤션" src="https://github.com/user-attachments/assets/b6d1dde7-5cd7-4127-90ec-973226c713cc">
+- 커밋 명령어: `npm run commit`
+- 스코프 설정
+  - client, cli, cloud-sdk, server
+  - 해당 없을 시 생략 가능
 
-- `npm run commit`
-- 커밋시 스코프(client, cli, cloud-sdk, server) 설정해서 커밋
-    - 스코프가 없을 시 생략
-
-# 👥 팀
-
+## 👥 팀
 |김범준|고동민|최재영|서건혁|
 |:---:|:---:|:---:|:---:|
 |FE|BE|BE|BE|
-|[p1n9](https://github.com/p1n9d3v)|[paulcjy](https://github.com/Gdm0714)|[Gdm0714](https://github.com/paulcjy)|[SeoGeonhyuk](https://github.com/SeoGeonhyuk)|
+|[p1n9]([https://github.com/p1n9d3v)|[Gdm0714](https://github.com/Gdm0714)|[paulcjy](https://github.com/paulcjy)|[SeoGeonhyuk](https://github.com/SeoGeonhyuk)|](https://github.com/p1n9d3v)%7C[paulcjy](https://github.com/Gdm0714)%7C[Gdm0714](https://github.com/paulcjy)%7C[SeoGeonhyuk](https://github.com/SeoGeonhyuk)%7C)
 |![](https://avatars.githubusercontent.com/u/152015839?v=4)|![](https://avatars.githubusercontent.com/u/50660440?v=4)|![](https://avatars.githubusercontent.com/u/86853786?v=4)|![](https://avatars.githubusercontent.com/u/60954160?v=4)|
 |커피|빵|고기|국수|
-
-
