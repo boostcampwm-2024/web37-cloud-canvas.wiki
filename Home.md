@@ -9,4 +9,12 @@
 따라서, 누구나 직관적으로 인프라를 구축, 실시간으로 상태를 확인, 통합 관리할 수 있는 **GUI 기반 인프라 관리 프로그램**을 개발하고자 합니다.
 
 # 팀
-[[깃허브 위키 사용법|github-wiki]]
+
+|김범준|고동민|최재영|서건혁|
+|:---:|:---:|:---:|:---:|
+|FE|BE|BE|BE|
+|[p1n9](https://github.com/p1n9d3v)|[paulcjy](https://github.com/Gdm0714)|[Gdm0714](https://github.com/paulcjy)|[SeoGeonhyuk](https://github.com/SeoGeonhyuk)|
+|![](https://avatars.githubusercontent.com/u/152015839?v=4)|![](https://avatars.githubusercontent.com/u/50660440?v=4)|![](https://avatars.githubusercontent.com/u/60954160?v=4)|![](https://avatars.githubusercontent.com/u/60954160?v=4)|
+|커피|빵|고기|국수|
+
+
