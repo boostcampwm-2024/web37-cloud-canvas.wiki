@@ -1,6 +1,3 @@
-
-<img src="https://github.com/user-attachments/assets/2d008755-a5e5-4aae-925d-5e7c54dfa7c8" width="400px" height="400px"/>
-
 # 프로젝트
 누구나 직관적으로 인프라를 구축, 실시간으로 상태를 확인, 통합 관리할 수 있는 **GUI 기반 인프라 관리 프로그램**
 
