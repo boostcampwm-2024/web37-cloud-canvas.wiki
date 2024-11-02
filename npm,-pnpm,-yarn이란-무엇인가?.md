@@ -81,8 +81,8 @@ package.json과 package-lock.json이 맡는 역할을 자세하게 본다면 다
 - npm install을 통해 설치된 패키지 파일들은 node_module이라는 폴더에 저장되고 관리되는데 이러한 패키지 파일들은 압축되지 않은 형태로 node_module에 존재하기 때문에 크기가 매우 커진다.
 - 유령 의존성 현상이 발생한다.
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/dd9eb0a2-9c82-43da-92ea-939474e849bb/b35200d8-c886-4d34-a3fc-628b9d4d15b1/image.png)
     
+    ![image](https://github.com/user-attachments/assets/09f57200-0787-451e-8372-80c45aa093d7)
     만약 패키지가 기존의 왼쪽에 있는 형태로 의존성 트리를 가지고 있다면, A 패키지를 두 번 설치하게 될 수도 있다. 
     
     이러한 문제로 인해서 npm은 왼쪽의 의존성 트리를 오른쪽과 같이 바꾸게 되는데 문제는 이러한 과정에서 최적화를 위해 의존성 트리의 레벨이 달라져 다른 쪽에서 의존성 관계를 가지고 있지 않은 다른 패키지를 가져올 수 있게 된다.
@@ -283,10 +283,10 @@ pnpm은 C언어의 포인터와 같이 패키지의 위치를 심볼릭 링크�
 
 # 참고 자료
 
-[[패키지 매니저 비교 - npm, yarn, pnpm](https://velog.io/@sebinn/%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B9%84%EA%B5%90-npm-yarn-pnpm)](https://velog.io/@sebinn/%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B9%84%EA%B5%90-npm-yarn-pnpm)
+[패키지 매니저 비교 - npm, yarn, pnpm](https://velog.io/@sebinn/%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B9%84%EA%B5%90-npm-yarn-pnpm)
 
-[[왜 기업들은 Yarn Berry를 많이 사용할까? - (1) (feat : npm)](https://html-jc.tistory.com/676)](https://html-jc.tistory.com/676)
+[왜 기업들은 Yarn Berry를 많이 사용할까? - (1) (feat : npm)](https://html-jc.tistory.com/676)](https://html-jc.tistory.com/676)
 
-[[[패키지 매니저] npm, yarn, pnpm, yarn-berry](https://velog.io/@seobbang/%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-npm-yarn-pnpm-yarn-berry)](https://velog.io/@seobbang/%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-npm-yarn-pnpm-yarn-berry)
+[[패키지 매니저] npm, yarn, pnpm, yarn-berry](https://velog.io/@seobbang/%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-npm-yarn-pnpm-yarn-berry)
 
-[[동기 | pnpm](https://pnpm.io/ko/motivation)](https://pnpm.io/ko/motivation)
+[동기 | pnpm](https://pnpm.io/ko/motivation)
