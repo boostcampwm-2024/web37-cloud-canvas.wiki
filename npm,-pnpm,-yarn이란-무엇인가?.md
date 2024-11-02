@@ -271,7 +271,7 @@ pnpm 역시 npm의 패키지 설치 속도가 느린 문제를 해결하기 위�
 
 pnpm은 C언어의 포인터와 같이 패키지의 위치를 심볼릭 링크하는 방식을 통해 의존성이 중복으로 설치되는 현상을 방지한다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/dd9eb0a2-9c82-43da-92ea-939474e849bb/0ccbe39e-6bca-4621-a451-c76663b3be9c/image.png)
+![image](https://github.com/user-attachments/assets/7af2fcde-953b-4d9d-8f67-24c8d5cef41d)
 
 위 사진처럼 전역적인 content-addressable store를 통해 비휘발성 메모리에 설치된 패키지와 코드를 연결하게 되고, 이러한 방식을 통해 패키지가 한 번만 설치될 수 있도록 보장한다. 만약 똑같은 패키지가 설치되려고 하면, content-addressable store에 공간을 참조해서, 만약 해당 패키지가 이미 설치되어 있다면 설치를 두 번 진행하지 않고 넘어가는 것이다.
 
