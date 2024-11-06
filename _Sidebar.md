@@ -1,13 +1,28 @@
 [[🏠Home|Home]]
 
-## About Project
+## 프로젝트 정보
 
-[[⚙️Feature|Feature]]
+-   프로젝트 소개
+-   백로그(깃헙 프로젝트 링크)
+-   [[⚙️Feature|Feature]]
+-   기술 스택
+-   기획/디자인
 
-## About Team
+## 팀 정보
 
-### Wiki
+-   팀원 소개
+-   그라운드 룰
+-   깃 관리
+-   이슈/PR 템플릿
 
+## 회의록
 
+-   정기 회의
+-   데일리 스크럼
+-   멘토링
+-   회고
+
+## Wiki
 
 [[😆Project Wiki|Project-Wiki]]
+[[index|index]]
