@@ -4,6 +4,8 @@
 
 ## About Team
 
+### Wiki
+
 [[🏠Home|Home]]
 
 [[⚙️Feature|Feature]]
