@@ -1,5 +1,9 @@
 # About
 
+## About Project
+
+## About Team
+
 [[🏠Home|Home]]
 
 [[⚙️Feature|Feature]]
