@@ -1,7 +1,7 @@
 # About
 
-[🏠Home](https://github.com/boostcampwm-2024/web37-cloud-canvas/wiki)
+[[🏠Home|Home]]
 
-[⚙️Feature](https://github.com/boostcampwm-2024/web37-cloud-canvas/wiki/Feature)
+[[⚙️Feature|Feature]]
 
-[😆Project Wiki](https://github.com/boostcampwm-2024/web37-cloud-canvas/wiki/Project-Wiki)
+[[😆Project Wiki|Project-Wiki]]
