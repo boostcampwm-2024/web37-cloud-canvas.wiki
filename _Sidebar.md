@@ -25,4 +25,4 @@
 ## Wiki
 
 [[😆Project Wiki|Project-Wiki]]
-[[index|index]]
+[[asdf|asdf]]
