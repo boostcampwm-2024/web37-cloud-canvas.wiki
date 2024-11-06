@@ -1,13 +1,13 @@
-# About
+[[🏠Home|Home]]
 
 ## About Project
+
+[[⚙️Feature|Feature]]
 
 ## About Team
 
 ### Wiki
 
-[[🏠Home|Home]]
 
-[[⚙️Feature|Feature]]
 
 [[😆Project Wiki|Project-Wiki]]
