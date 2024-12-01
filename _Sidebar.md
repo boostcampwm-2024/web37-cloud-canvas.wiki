@@ -19,12 +19,8 @@
 
 -   [[회의록 리스트|📑 회의록 모음]]
 -   [[데일리 스크럼|daily-scrum-index]]
--   멘토링
--   회고
 -   [[산출물|프로젝트 산출물]]
 
 ## Wiki
 
 -   [[😆Project Wiki|Project-Wiki]]
--   [[asdf|asdf]]
--   [[asdf2|qwer/asdf]]
