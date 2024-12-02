@@ -21,4 +21,4 @@
 
 ## Wiki
 
--   [[😆Project Wiki|Project-Wiki]]
+-   [[Project Wiki|Project-Wiki]]
