@@ -24,12 +24,3 @@
 
 ## 🏃 Sprint 5
 - [2024.11.25(월)](https://pleasant-muenster-8f5.notion.site/585eb1a8eac2494d8423cab44fcb03f8?pvs=4)
-- [[2024.11.26(화)|daily-scrum-241126]]
-- [[2024.11.27(수)|daily-scrum-241127]]
-- [[2024.11.28(목)|daily-scrum-241128]]
-
-## 🏃 Sprint 6
-- [[2024.12.02(월)|daily-scrum-241202]]
-- [[2024.12.03(화)|daily-scrum-241203]]
-- [[2024.12.04(수)|daily-scrum-241204]]
-- [[2024.12.05(목)|daily-scrum-241205]]
